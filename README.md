@@ -15,6 +15,7 @@ I am a Computer Science student with a strong background in Chemistry. My work c
 - Full-Stack Development
 - Data Analysis
 - Scientific Research
+- Big Data
 
 ## Current Projects
 
